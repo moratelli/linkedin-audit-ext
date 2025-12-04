@@ -29,9 +29,13 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*GATE: All items must be checked and confirmed before starting implementation.*
 
-[Gates determined based on constitution file]
+- [ ] **I. Uncompromising Code Quality**: Have we established strict linting, static analysis, and TypeScript `strict` mode configurations?
+- [ ] **II. Comprehensive Testing**: Does the plan include a clear strategy for unit, integration, and/or end-to-end testing for all new functionality?
+- [ ] **III. Consistent User Experience**: If there are UI/UX changes, have they been reviewed against the project's design patterns and style guide?
+- [ ] **IV. Performance as a Core Requirement**: Have performance requirements for this feature been defined and a plan for testing them established?
+- [ ] **V. Pragmatic and Clean Architecture**: Does the proposed architecture adhere to SOLID/DRY and KISS principles? Is it the simplest effective solution?
 
 ## Project Structure
 

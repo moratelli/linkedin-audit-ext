@@ -8,7 +8,7 @@ description: "Task list template for feature implementation"
 **Input**: Design documents from `/specs/[###-feature-name]/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
-**Tests**: The examples below include test tasks. Tests are OPTIONAL - only include them if explicitly requested in the feature specification.
+**Tests**: Per the constitution (**II. Comprehensive and Rigorous Testing**), tests are non-negotiable. The tasks below must include tests for all new functionality.
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story.
 
@@ -146,16 +146,18 @@ Examples of foundational tasks (adjust based on your project):
 
 ---
 
-## Phase N: Polish & Cross-Cutting Concerns
+## Phase N: Final Review & Cross-Cutting Concerns
 
-**Purpose**: Improvements that affect multiple user stories
+**Purpose**: Final review to ensure compliance with the project constitution and polish the feature.
 
-- [ ] TXXX [P] Documentation updates in docs/
-- [ ] TXXX Code cleanup and refactoring
-- [ ] TXXX Performance optimization across all stories
-- [ ] TXXX [P] Additional unit tests (if requested) in tests/unit/
-- [ ] TXXX Security hardening
-- [ ] TXXX Run quickstart.md validation
+- [ ] **Code Quality Review**: Perform a final pass on all new code to ensure it meets the **Uncompromising Code Quality** principle (readability, no hacks, adherence to style guides).
+- [ ] **Architecture Review**: Validate that the final implementation aligns with the **Pragmatic and Clean Architecture** principle (SOLID, DRY, KISS). Has any unnecessary complexity been introduced?
+- [ ] **Performance Validation**: Execute performance tests and verify that the feature meets the metrics defined by the **Performance as a Core Requirement** principle.
+- [ ] **Testing Review**: Confirm that test coverage is adequate and that all tests (unit, integration, E2E) align with the **Comprehensive and Rigorous Testing** principle.
+- [ ] **UX Consistency Check**: For features with a UI, perform a final check to ensure it meets the **Consistent and High-Quality User Experience** principle.
+- [ ] **Documentation**: Ensure all necessary documentation (in-code comments, `quickstart.md`, etc.) is complete and accurate.
+- [ ] **Security Hardening**: Review for potential security vulnerabilities.
+- [ ] **Refactoring**: Address any remaining `TODO`s or areas for cleanup identified during development.
 
 ---
 

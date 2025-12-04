@@ -1,50 +1,54 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+    Sync Impact Report:
+
+    - Version change: N/A -> 1.0.0
+    - New Principles Added:
+        - I. Uncompromising Code Quality
+        - II. Comprehensive and Rigorous Testing
+        - III. Consistent and High-Quality User Experience
+        - IV. Performance as a Core Requirement
+        - V. Pragmatic and Clean Architecture
+    - Templates requiring updates:
+        - [x] .specify/templates/plan-template.md
+        - [x] .specify/templates/spec-template.md
+        - [x] .specify/templates/tasks-template.md
+-->
+# linkedin-audit-ext Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Uncompromising Code Quality
+All code must adhere to the strictest industry standards to ensure it is robust, maintainable, and secure. "Hacky" or clever-but-unclear solutions are strictly forbidden.
+- **Static Analysis:** Linting and static analysis rules must be strictly enforced via automated tooling.
+- **TypeScript Strict Mode:** The entire codebase must compile cleanly with TypeScript's `strict` mode enabled.
+- **Clarity over Brevity:** Code should be written for human readability and long-term maintenance.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Comprehensive and Rigorous Testing
+Testing is a non-negotiable, integral part of the development lifecycle to ensure reliability and prevent regressions.
+- **Test-Driven Development (TDD):** New features and bug fixes should be accompanied by comprehensive unit, integration, and/or end-to-end tests.
+- **High Test Coverage:** Maintain a high level of test coverage, with active monitoring to prevent its decay.
+- **Green Builds:** All tests must pass before any code is merged into the main branch.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Consistent and High-Quality User Experience
+The user experience must be consistent, intuitive, and professional across the entire application.
+- **Design Patterns:** UI components and user interactions must adhere to established design patterns and a project-wide style guide.
+- **UX Review:** All user-facing changes must be reviewed to ensure they maintain UX consistency and quality.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance as a Core Requirement
+Application performance is a critical feature and must be treated as a primary requirement, not an afterthought.
+- **Efficient Code:** All development must be done with performance considerations in mind, avoiding known bottlenecks.
+- **Performance Budget:** Critical user journeys must have defined performance budgets (e.g., load time, response time), which are actively monitored.
+- **No Regressions:** Performance regressions are considered bugs and must be addressed with high priority.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Pragmatic and Clean Architecture
+The architecture must be clean, maintainable, and scalable, balancing established principles with practical needs.
+- **SOLID, DRY Principles:** Apply SOLID and Don't Repeat Yourself (DRY) principles to build decoupled, reusable, and robust components.
+- **KISS Principle:** Avoid unnecessary layers of abstraction or complexity. Favor simplicity and clarity (Keep It Simple, Stupid).
+- **Proactive Refactoring:** "Code smells" or overly complex modules must be proactively and continuously refactored to improve the codebase health.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution is the ultimate authority on development standards and practices for this project. It supersedes all other guidelines.
+- **Compliance by Default:** All contributions and code reviews must verify full compliance with these principles.
+- **Justified Deviations:** Any deviation must be explicitly justified, documented, and approved by the project lead(s) before being merged.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-04 | **Last Amended**: 2025-12-04

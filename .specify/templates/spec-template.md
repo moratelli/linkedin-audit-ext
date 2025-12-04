@@ -95,6 +95,14 @@
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
+### Non-Functional Requirements (Informed by the Constitution)
+
+- **NFR-001 (Code Quality)**: All code MUST adhere to the project's established linting rules and pass static analysis. TypeScript code MUST compile with `strict` mode.
+- **NFR-002 (Testing)**: All functionality MUST be accompanied by sufficient unit, integration, or end-to-end tests to ensure correctness and prevent regressions.
+- **NFR-003 (User Experience)**: The user interface and interactions MUST be consistent with the project's existing design patterns and style guide.
+- **NFR-004 (Performance)**: The feature MUST meet the defined performance criteria outlined in the Success Criteria. Any critical user interaction should be benchmarked.
+- **NFR-005 (Architecture)**: The implementation MUST follow SOLID, DRY, and KISS principles. Architectural decisions that add complexity require explicit justification.
+
 ### Key Entities *(include if feature involves data)*
 
 - **[Entity 1]**: [What it represents, key attributes without implementation]
